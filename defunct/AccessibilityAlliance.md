@@ -5,7 +5,7 @@ _**Note: Charlie wrote this and doesn't really know what she's doing, so suggest
 ## Purpose
 Wow accessibility at Olin needs a revamp, and badly. Students in wheelchairs come here, get excited, and then realize this campus is terrible for their needs! Which not only sucks, but means it's almost certainly awful for the needs of students already on campus! It's finally time to do something about it.
 
-Speaking of DO SOMETHING, what happened to Do Something time at Olin (you know, how now one has class after 3:10 on Fridays)? What if we used that time to improve the quality of life for everyone on campus? And by "what if" I mean LET'S DO IT!! Woo!!
+Speaking of DO SOMETHING, what happened to Do Something time at Olin (you know, how no one has class after 3:10 on Fridays)? What if we used that time to improve the quality of life for everyone on campus? And by "what if" I mean LET'S DO IT!! Woo!!
 
 Conversations and preliminary resources available in the room of Charlie Weiss, EH2W, first door on your left.
 
@@ -14,7 +14,7 @@ There will be a mailing list, but anyone with a true spirit may join. However, t
 
 * At this point, this is new, and we will probably mess up a lot
 * But you should also do your best to listen to the needs of others
-* And then accomodate them
+* And then accommodate them
 * If you feel sketch about something, ask about it (CharlieW volunteers as tribute)
 * People usually want to help! If they can't, don't be rude-- they definitely have already something on their plate
 * If you have a good idea, tell the club! Or a stupid idea! Any idea has potential! (except the ones that don't)
@@ -49,7 +49,7 @@ Boy do I have a lot of ideas! Including, but not necessarily limited to or actua
 * Club volunteers to do stress-relieving services for others in times of need (laundry, making a bed, grocery shopping)
 * Weighted blanket making
 * Stitch and bitch (dunno if anyone else is keeping this up, but I love it)
-* Club funding to pay for transporation to far away appointments
+* Club funding to pay for transportation to far away appointments
 * Written guides on how to effectively navigate the medical world as a dumb fake adult
 * Conversations about disability at Olin and in general (including invisibile illnesses, respect, weird social dynamics, etc.)
 * Conversations about people's preferred labels

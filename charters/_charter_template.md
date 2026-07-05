@@ -62,7 +62,7 @@ respect the neighboring private properties, and not release any non-native
 snake species.
 
 Additionally, all club members are expected to adhere to the following
-pledge, adapted from the [Contributer Covenant](https://www.contributor-covenant.org/)
+pledge, adapted from the [Contributor Covenant](https://www.contributor-covenant.org/)
 (v2.0) by Coraline Ada Ehmke, used under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/):
 
 ### Our Pledge

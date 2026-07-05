@@ -9,11 +9,11 @@ Climbing fun for everyone! Our team will be founded on several key tenets:
 3. Lowering the Barrier of Entry for Beginners
   a. Free Passes to Start
   b. Helping Fund and Kickstart a Climbing Career
-4. Dont let consistency turn into monotony! i.e. Do more than indoor gym practices
+4. Don't let consistency turn into monotony! i.e. Do more than indoor gym practices
   a. Taking skill building classes, like learning to Lead Climb.
   b. Participating in External Competitions (like B3 Boston Boulder Brawl) or Externally-hosted Climbing Events.
   c. Outdoor Climbing.
-  d. Internally organized events (Holloween Dress Up Climb, Watch Reel Rock XX screenings together)
+  d. Internally organized events (Halloween Dress Up Climb, Watch Reel Rock XX screenings together)
 
 ## Membership 
 

@@ -10,7 +10,7 @@ The club’s goal is to promote a better understanding of statistical methods an
 ## Membership
 Any student within the BOW community can join the Data Science club. 
 There are no criteria for membership. 
-Anyone who is interested may sign up for the mailing list and attends meetings.
+Anyone who is interested may sign up for the mailing list and attend meetings.
 However, not all members will be able to attend the competitions due to individual time restraints.
 Even so, the Data Science club does not differentiate between inactive and active members.
 

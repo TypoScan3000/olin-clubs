@@ -7,7 +7,7 @@ The Interactive Robotics Laboratory is a research team that allows students inte
 
 ## Membership
 
-Membership is open to everyone. Members are strongly encouraged to attend weekly meeting schedules, generally 8 hours a week. The club pushes for more hours than average because we have a history of producing better work and learning more when people put in more time. Of course, members can also just attend what they can, and their projects will be scoped according the time they can commit.
+Membership is open to everyone. Members are strongly encouraged to attend weekly meeting schedules, generally 8 hours a week. The club pushes for more hours than average because we have a history of producing better work and learning more when people put in more time. Of course, members can also just attend what they can, and their projects will be scoped according to the time they can commit.
 
 ## Officers and Roles
 

@@ -13,7 +13,7 @@ Membership is open to everyone. Babson and Wellesley students are welcome!
 ## Officers and Roles
 
 Officers: Emma Pan, Shreya Chowdhary, Sam Daitzman, Arwen Sadler
-Members: General members of the team who participate in activities and helps shape/define what the club looks like.
+Members: General members of the team who participate in activities and help shape/define what the club looks like.
 
 ## Transition Protocol
 
